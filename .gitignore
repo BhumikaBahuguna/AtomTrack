@@ -1,0 +1,39 @@
+# AtomTrack
+
+## Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+## Environment
+.env
+.env.local
+.env.production
+
+## Database
+*.db
+*.db-shm
+*.db-wal
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+npm-debug.log*
+
+## Build output
+frontend/dist/
